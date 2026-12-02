@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -7 600 151" role="img" aria-labelledby="label">
+<title id="label">METE-PIN</title>
+<defs>
+<linearGradient id="orange" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffae42"/><stop offset="1" stop-color="#ff6518"/></linearGradient>
+<linearGradient id="steel"><stop stop-color="#fbffff"/><stop offset=".19" stop-color="#687493"/><stop offset=".32" stop-color="#e7f9ff"/><stop offset=".54" stop-color="#55537c"/><stop offset=".72" stop-color="#e6f9ff"/><stop offset="1" stop-color="#7c80a7"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#aa4016"/><stop offset=".46" stop-color="#ffe3a1"/><stop offset=".6" stop-color="#ff9736"/><stop offset="1" stop-color="#a23818"/></linearGradient>
+<pattern id="wrap" width="12" height="18" y="-9" patternUnits="userSpaceOnUse"><rect width="12" height="18" fill="#211831"/><path d="M0 0L12 18M12 0L0 18" stroke="#80618e" stroke-width="2"/><path d="M0 5L3 9 0 13M12 5L9 9 12 13" fill="#ffae46"/></pattern>
+<filter id="mist" filterUnits="userSpaceOnUse" x="-25" y="-38" width="500" height="92"><feGaussianBlur stdDeviation="6"/></filter>
+<path id="edge" d="M0 0L41 10H431" fill="none"/>
+<path id="E" d="M0 0H49L44 15H17V28H42L38 42H17V56H49L44 72H0Z"/>
+</defs>
+<style>
+.letters{stroke:#130c20;stroke-width:6;paint-order:stroke;stroke-linejoin:round}
+.haze{animation:breathe 2s ease-in-out infinite alternate}
+.glint{stroke-dasharray:58 440;animation:slide 3.4s linear infinite}
+@keyframes breathe{from{opacity:.58}to{opacity:1}}
+@keyframes slide{to{stroke-dashoffset:498}}
+@media(prefers-reduced-motion:reduce){.glint,.haze{animation:none}}
+</style>
+<g class="letters" transform="translate(64 36) skewX(-9)">
+<use href="#E" x="72" fill="white"/>
+
+<path fill="url(#orange)" d="M323 0H341V72H323Z"/>
+</g>
+<g transform="translate(18 101) rotate(-8) scale(1.05 .83)">
+<path fill="#302946" stroke="#100a1d" stroke-width="4" d="M0 0L51-7H434V10H41Z"/>
+<path fill="url(#steel)" d="M0 0L51-7H434V0Z"/>
+<path fill="#5a558b" d="M0 0H434V10H41Z"/>
+<path fill="none" stroke="#f1fcff" stroke-width="1.5" d="M21 0H430M51-7H428"/>
+<path fill="none" stroke="#b5acdf" d="M35 5 Q53 1 71 5 T107 5 T143 5 T179 5 T215 5 T251 5 T287 5 T323 5 T359 5 T395 5 T431 5"/>
+<g class="haze"><use href="#edge" stroke="#9b26ff" stroke-width="22" filter="url(#mist)"/><use href="#edge" stroke="#b551ff" stroke-width="7"/></g>
+<use href="#edge" stroke="#efd2ff" stroke-width="2"/>
+<use href="#edge" class="glint" stroke="white" stroke-width="3.5"/>
+<rect x="453" y="-9" width="76" height="18" rx="4" fill="url(#wrap)" stroke="#a87a56"/>
+<g fill="url(#gold)" stroke="#31182c" stroke-width="2">
+<path d="M422-9H445V11H422L428 1Z"/>
+<path d="M430-39L451-26 455-12 466 0 458 11 456 25 437 42 445 21 441 10 433 0 442-13 441-22Z"/>
+<path d="M524-10L534-13 545 0 534 13 524 10Z"/>
+</g>
+<path fill="#251934" stroke="#ffe7a3" d="M438 0L450-13 462 0 450 13Z"/>
+<path fill="#ff7427" d="M443 0L450-8 457 0 450 8Z"/><path fill="#ffe6ac" d="M443 0L450-8V0Z"/>
+<path fill="#432044" d="M530 0L535-5 539 0 535 5Z"/>
+</g>
+<g class="letters" transform="translate(64 36) skewX(-9)">
+<path fill="white" d="M0 72V0H16L33 30 50 0H66V72H49V31L33 57 17 31V72Z M126 0H181L177 16H161V72H143V16H126Z"/>
+<g fill="url(#orange)">
+<use href="#E" x="185"/><path d="M237 30H258V43H237Z"/>
+<path fill-rule="evenodd" d="M264 72V0H305L317 12V37L305 49H282V72ZM282 15V34H296L300 30V19L296 15Z"/>
+<path d="M347 72V0H364L387 39V0H404V72H387L364 33V72Z"/>
+</g></g></svg>
